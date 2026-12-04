@@ -1,6 +1,7 @@
 ## Online Retail Analysis
 
 End-to-end analysis of a UK online retailer's transactions.
+https://archive.ics.uci.edu/dataset/352/online+retail
 
 ## Planned Tools I am using
 - Python – data cleaning
